@@ -1,0 +1,226 @@
+<mxfile host="app.diagrams.net" modified="2026-04-02T17:30:00.000Z" agent="Mozilla/5.0" version="24.7.17">
+  <diagram id="ctx-bike" name="1. Контекст модели">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="2" value="SADT: Контекст модели&#xa;Информационная система: Учет проката велосипедов" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;align=center;verticalAlign=middle;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1560" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="3" value="Список данных" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;align=left;verticalAlign=top;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="110" width="480" height="760" as="geometry"/>
+        </mxCell>
+        <mxCell id="4" value="• Данные клиента&#xa;• Паспортные данные / ID&#xa;• Каталог велосипедов&#xa;• Тарифы проката&#xa;• График доступности&#xa;• Заявка на прокат&#xa;• Договор проката&#xa;• Данные оплаты&#xa;• Статус выдачи/возврата&#xa;• Акт осмотра состояния&#xa;• Штрафы и доплаты&#xa;• История прокатов&#xa;• Отчет по выручке&#xa;• Отчет по загрузке парка" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="60" y="150" width="440" height="700" as="geometry"/>
+        </mxCell>
+        <mxCell id="5" value="Список функций" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;align=left;verticalAlign=top;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="560" y="110" width="560" height="760" as="geometry"/>
+        </mxCell>
+        <mxCell id="6" value="• Зарегистрировать клиента&#xa;• Принять заявку на прокат&#xa;• Проверить доступность велосипеда&#xa;• Рассчитать стоимость аренды&#xa;• Оформить договор&#xa;• Принять оплату&#xa;• Выдать велосипед клиенту&#xa;• Зафиксировать возврат&#xa;• Оценить состояние после возврата&#xa;• Начислить штраф (при необходимости)&#xa;• Закрыть прокат&#xa;• Сформировать отчетность" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="580" y="150" width="520" height="700" as="geometry"/>
+        </mxCell>
+        <mxCell id="7" value="Позиции / роли" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;align=left;verticalAlign=top;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="110" width="400" height="360" as="geometry"/>
+        </mxCell>
+        <mxCell id="8" value="• Клиент&#xa;• Администратор проката&#xa;• Кассир&#xa;• Техник/механик&#xa;• Руководитель точки проката" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="150" width="360" height="300" as="geometry"/>
+        </mxCell>
+        <mxCell id="9" value="Ключевая точка зрения для модели: АДМИНИСТРАТОР ПРОКАТА" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="510" width="400" height="80" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <diagram id="goal-bike" name="2. Цель и точка зрения">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="2" value="SADT: Цель и точка зрения модели" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;align=center;verticalAlign=middle;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1560" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="3" value="Вопросы, на которые должна отвечать модель" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;align=left;verticalAlign=top;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="110" width="880" height="460" as="geometry"/>
+        </mxCell>
+        <mxCell id="4" value="1) Как быстро принять заявку клиента на прокат?&#xa;2) Как проверить доступность велосипеда по времени?&#xa;3) Как корректно рассчитать стоимость проката?&#xa;4) Как оформить договор и оплату без ошибок?&#xa;5) Как зафиксировать факт выдачи и возврата?&#xa;6) Как учитывать повреждения и штрафы?&#xa;7) Какие отчеты нужны для контроля работы точки проката?" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="60" y="150" width="840" height="400" as="geometry"/>
+        </mxCell>
+        <mxCell id="5" value="Цель модели" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;align=left;verticalAlign=top;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="960" y="110" width="620" height="220" as="geometry"/>
+        </mxCell>
+        <mxCell id="6" value="Формализовать процесс учета проката велосипедов:&#xa;от приема заявки до закрытия проката и формирования отчетов,&#xa;минимизируя ошибки в оформлении и расчетах." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="980" y="150" width="580" height="160" as="geometry"/>
+        </mxCell>
+        <mxCell id="7" value="Кандидаты точки зрения" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;align=left;verticalAlign=top;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="610" width="520" height="260" as="geometry"/>
+        </mxCell>
+        <mxCell id="8" value="• Клиент&#xa;• Администратор проката&#xa;• Кассир&#xa;• Руководитель точки" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="60" y="650" width="480" height="200" as="geometry"/>
+        </mxCell>
+        <mxCell id="9" value="Выбранная точка зрения: АДМИНИСТРАТОР ПРОКАТА" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="690" width="360" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="10" value="Обоснование выбора" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;align=left;verticalAlign=top;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="610" width="580" height="260" as="geometry"/>
+        </mxCell>
+        <mxCell id="11" value="Администратор координирует ключевые операции проката,&#xa;работает с клиентом, системой учета и финансовыми документами,&#xa;поэтому охватывает основной поток управления процессом." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="650" width="540" height="200" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <diagram id="a0-bike" name="3. Диаграмма верхнего уровня A0">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="2" value="A0. Диаграмма верхнего уровня&#xa;ИС: Учет проката велосипедов" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;align=center;verticalAlign=middle;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1560" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="100" value="1. Принять заявку&#xa;и проверить клиента" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="170" y="300" width="240" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="101" value="2. Проверить&#xa;доступность велосипеда" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="460" y="300" width="240" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="102" value="3. Оформить договор&#xa;и оплату" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="750" y="300" width="240" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="103" value="4. Выдать и&#xa;принять велосипед" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="300" width="240" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="104" value="5. Закрыть прокат&#xa;и сформировать отчет" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1330" y="300" width="230" height="110" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="200" value="Заявка клиента" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" target="100">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="330" as="sourcePoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="201" value="Документ клиента" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" target="100">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="370" as="sourcePoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="210" value="Тарифы и правила" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" target="102">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="880" y="120" as="sourcePoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="211" value="Политика залога" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" target="102">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="980" y="120" as="sourcePoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="212" value="Регламент осмотра" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" target="103">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1140" y="120" as="sourcePoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="220" value="Проверенный клиент" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="100" target="101">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="221" value="Свободный велосипед" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="101" target="102">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="222" value="Договор + подтверждение оплаты" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="102" target="103">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="223" value="Данные возврата и осмотра" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="103" target="104">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="230" value="Закрытая заявка" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="104">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1570" y="335" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="231" value="Отчет по прокату" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="104">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1570" y="380" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="240" value="Администратор" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" target="100">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="220" y="880" as="sourcePoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="241" value="Система учета" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" target="102">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="860" y="880" as="sourcePoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="242" value="Касса / POS" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" target="104">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1390" y="880" as="sourcePoint"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <diagram id="a-0-bike" name="4. Обобщенная диаграмма A-0">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="2" value="A-0. Обобщенная диаграмма верхнего уровня" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;align=center;verticalAlign=middle;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1560" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="100" value="Организовать учет проката велосипедов" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;strokeWidth=3;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="500" y="290" width="600" height="240" as="geometry"/>
+        </mxCell>
+        <mxCell id="200" value="Заявка клиента" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" target="100">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="360" as="sourcePoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="201" value="Данные о велосипедах" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" target="100">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="440" as="sourcePoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="210" value="Тарифы и правила" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" target="100">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="130" as="sourcePoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="211" value="Регламент осмотра" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" target="100">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="940" y="130" as="sourcePoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="220" value="Закрытая заявка + договор" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="100">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1480" y="350" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="221" value="Отчет о выручке и загрузке" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" source="100">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1480" y="430" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="230" value="Администратор" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" target="100">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="660" y="860" as="sourcePoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="231" value="Касса / POS / система учета" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="1" target="100">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="940" y="860" as="sourcePoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="300" value="Цель: обеспечить прозрачный и корректный учет прокатов,&#xa;оплат, возвратов и технического состояния велосипедов." style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="440" y="590" width="740" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="301" value="Точка зрения: администратор проката." style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="440" y="690" width="740" height="60" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
